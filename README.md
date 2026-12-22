@@ -200,5 +200,4 @@ flow, threading model and security boundaries.
 
 ## License
 
-GNU General Public License v3.0. See [LICENSE](LICENSE) for the full text and
-[NOTICE](NOTICE) for copyright and third-party attribution.
+GNU General Public License v3.0. See [LICENSE](LICENSE) for the full text 
