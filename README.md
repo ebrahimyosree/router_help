@@ -25,10 +25,14 @@ external servers, and no changes to system or browser TLS settings.
 ---
 
 ## Screenshots
+<img width="1920" height="1080" alt="Screenshot_20261222_190231" src="https://github.com/user-attachments/assets/c8117baa-9364-46ed-ac98-58e5d2727ae6" />
 
-> Screenshots are not checked in yet. The suggested captures for the first
-> release are: the opener window in English (LTR), the opener window in Arabic
-> (RTL), an embedded router page, and the diagnostics dialog.
+
+<img width="1920" height="1080" alt="Screenshot_20261222_190302" src="https://github.com/user-attachments/assets/0f641d0f-c370-4d32-b8d1-3bad72934e09" />
+
+
+<img width="1920" height="1080" alt="Screenshot_20261222_190223" src="https://github.com/user-attachments/assets/be8fce35-d84c-49b3-a37d-ffc509829374" />
+
 
 ---
 
@@ -86,7 +90,7 @@ external servers, and no changes to system or browser TLS settings.
 ## Installation
 
 ```bash
-git clone <your-repository-url> router_help
+git clone https://github.com/ebrahimyosree/router_help
 cd router_help
 
 python -m venv .venv
